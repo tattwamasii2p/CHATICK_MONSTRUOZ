@@ -8,3 +8,4 @@
 <ffi> TELEWAXOR ircv3
 implement a chat superapp for i2p, onion, and yggdrasil, and maybe other netorking means in the future, according to this doc
 use quasar and nvm, install all these
+add community-server-gateway app as a docker compose using postgresql with community-server-gateway-admin web utility allowing to 1. 'backup all postgresl data with all other state data' and 2. 'restore all postgresql data (erase current state)' and 3. 'migrate all (code and data) to the latest version of community-server-gateway-apps'
